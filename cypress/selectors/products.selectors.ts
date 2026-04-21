@@ -18,6 +18,6 @@ export const productsSelectors = {
   addToCartButton: 'button.cart',
 
   cartModal: '.modal-content',
-  continueShoppingButton: '.btn-success',
+  continueShoppingButton: '.modal-content .btn-success',
   viewCartLinkInModal: 'a[href="/view_cart"]',
 }

@@ -1,0 +1,15 @@
+node_modules/
+
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+dist/
+coverage/
+
+.env
+.env.*
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

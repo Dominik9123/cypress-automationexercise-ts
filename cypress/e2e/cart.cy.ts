@@ -8,11 +8,13 @@ describe('Cart', () => {
         cy.get(productsSelectors.productCards)
             .first()
             .trigger('mouseover')
-            .find('a.add-to-cart') // Zawezenie selektoru 
+            .find(productsSelectors.addToCartButtons)
             .first()
             .click({ force: true})
 
         cy.get(productsSelectors.cartModal).should('be.visible')
+        // PL: Ograniczamy wyszukiwanie do modala, bo link "View Cart" wystepuje tez poza nim.
+        // EN: We scope the lookup to the modal because "View Cart" also appears elsewhere.
         cy.contains(productsSelectors.cartModal, 'View Cart').click()
 
 

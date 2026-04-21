@@ -22,6 +22,5 @@ export const authSelectors = {
   createAccountButton: 'button[data-qa="create-account"]',
 
   continueButton: 'a[data-qa="continue-button"]',
-  loggedInAs: 'li:has(a i.fa-user)',
   logoutLink: 'a[href="/logout"]'
 }

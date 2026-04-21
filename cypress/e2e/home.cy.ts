@@ -1,3 +1,6 @@
+// PL: Uzywamy contains(), bo ten test ma sprawdzac widoczne etykiety menu.
+// EN: We use contains() because this test verifies visible menu labels.
+
 describe('Home page', () => {
   it('should open home page and display main menu', () => {
     cy.visit('/')
