@@ -84,7 +84,6 @@ npm run cy:run:chrome
 
 ### Uwagi
 
-- Projekt nalezy spakowac bez folderu `node_modules`.
 - Adres bazowy aplikacji jest ustawiony w pliku `cypress.config.ts`.
 
 ---
@@ -173,5 +172,4 @@ npm run cy:run:chrome
 
 ### Notes
 
-- The project should be zipped without the `node_modules` folder.
 - The application base URL is configured in `cypress.config.ts`.
